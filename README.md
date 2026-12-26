@@ -5,7 +5,7 @@
 
 <!-- TYPING SVG CON IDENTIDAD PROFESIONAL DE ALTO IMPACTO -->
 <a href="https://github.com/frankitoromas-tech">
-  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=%CE%A6%CF%81%CE%B1%CE%BD%CE%BA%CE%BF%CF%83%CF%8D%CE%BD%CE%B7%20%2F%20Francus.%20%F0%9F%94%A5%20%E2%80%94%20Frank%20Emiliano%20Vargas%20Huam%C3%A1n;Backend%20Software%20Engineer%20%7C%20Java%2017%20%7C%20Spring%20Boot%203%20%7C%20JPA%20Hibernate;Ingenier%C3%ADa%20de%20IAs%20Ag%C3%A9nticas%20%7C%20Model%20Context%20Protocol%20(FastMCP)%20%7C%20Agent%20Shield;Arquitectura%20Hexagonal%20%7C%208%20Patrones%20GoF%20%7C%20Clean%20Architecture;Algoritmos%20Avanzados%20%7C%20Grafos%20Dijkstra%20%7C%20PriorityQueue%20%7C%20AVL;Infraestructura%20TI%20%7C%20Docker%20Compose%20%7C%20Cisco%20Packet%20Tracer%20(VLSM);Disponible%20para%20Pr%C3%A1cticas%20Preprofesionales%20(Turno%20Diurno%20100%25%20Libre)\" alt=\"Typing SVG\" />
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=820&lines=%CE%A6%CF%81%CE%B1%CE%BD%CE%BA%CE%BF%CF%83%CF%8D%CE%BD%CE%B7+%2F+Francus.+|+Frank+Emiliano+Vargas+Huam%C3%A1n;Backend+Software+Engineer+|+Java+17+|+Spring+Boot+3+|+JPA+Hibernate;Ingenier%C3%ADa+de+IAs+Ag%C3%A9nticas+|+Model+Context+Protocol+(FastMCP)+|+Agent+Shield;Arquitectura+Hexagonal+|+8+Patrones+GoF+|+Clean+Architecture;Cloud+%26+Infraestructura+|+GCP+(VPC%2FMIG%2FCloud+SQL)+|+Docker+Compose+|+Cisco+VLSM;Disponible+para+Pr%C3%A1cticas+Preprofesionales+(8vo+Ciclo+UTP,+Turno+Diurno+Libre)" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -30,14 +30,14 @@
 
 ## 🏛️ Perfil Profesional & Filosofía de Ingeniería
 
-Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Universidad Tecnológica del Perú (UTP)** enfocado en la construcción de sistemas backend robustos, modulares y de alto rendimiento, junto con la orquestación de **sistemas de Inteligencia Artificial Agéntica (MCP)** y automatización de procesos.
+Estudiante de **8vo ciclo de Ingeniería de Sistemas e Informática** en la **Universidad Tecnológica del Perú (UTP)** enfocado en la construcción de sistemas backend robustos, modulares y verificables, junto con la orquestación de **sistemas de Inteligencia Artificial Agéntica (MCP)**, arquitectura cloud en GCP y automatización de procesos.
 
 ### Pilares de Competencia Técnica:
 - ☕ **Backend Enterprise (Java 17 & Spring Boot 3):** Implementación de arquitecturas desacopladas (**Hexagonal / Puertos y Adaptadores**, MVC, DAO), seguridad transaccional con **Spring Security & JWT HMAC-SHA384**, persistencia con **Spring Data JPA / Hibernate**, y gestión de bases de datos relacionales (**MySQL 8.x, PostgreSQL 15**).
 - 🛡️ **Patrones de Diseño GoF & Principios SOLID:** Dominio aplicado de 8 patrones de diseño clásicos (**Singleton, Factory Method, Builder, Adapter, Decorator, Proxy, Command, State**) con separación estricta de responsabilidades y pruebas unitarias exhaustivas con **JUnit 5 y AssertJ**.
 - 🤖 **IAs Agénticas & Protocolo MCP (Model Context Protocol):** Desarrollo de firewalls de seguridad agéntica (**Agent Shield**), pasarelas empresariales **Spring AI MCP Gateway (stdio/SSE)**, control de herramientas con validación estricta Pydantic y sandboxing de permisos de ejecución (*Allow / Ask / Deny*).
 - 🚦 **Algoritmia & Complejidad Computacional:** Implementación rigurosa de grafos dirigidos ponderados, colas de prioridad (`PriorityQueue`) para caminos mínimos (**Dijkstra**) y estructuras de datos auto-balanceadas (**AVL Trees & Min-Heaps**).
-- 🌐 **Infraestructura, Redes & DevSecOps:** Diseño y subnetting de topologías de red **IPv4/IPv6 (VLSM)**, servicios corporativos (DNS, DHCP, SMTP, SSH) en **Cisco Packet Tracer 9.0**, orquestación en contenedores con **Docker Compose** y despliegues en **Railway / Coolify**.
+- 🌐 **Infraestructura, Cloud & DevSecOps:** Arquitectura en **Google Cloud Platform (VPC, MIG, Cloud SQL, IAM, IAP)**, diseño y subnetting **IPv4/IPv6 (VLSM)** en **Cisco Packet Tracer 9.0**, contenedores con **Docker Compose** y despliegues en **Vercel / Railway / Coolify**.
 
 ---
 
@@ -51,8 +51,8 @@ Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Un
 | **Bases de Datos** | `MySQL 8.x` · `PostgreSQL 15` · `H2 Database` · `Modelado Relacional 3FN` · `Auditoría Transaccional` |
 | **IAs Agénticas & RPA** | `Python 3.11+` · `Model Context Protocol (FastMCP)` · `Playwright` · `Chromium Headless` · `RAG Vectorial` |
 | **Arquitectura & Patrones** | `Arquitectura Hexagonal` · `Patrones GoF (8 implementados)` · `SOLID` · `Clean Code` · `DTO / Mapper` |
-| **Infraestructura & Redes** | `Docker` · `Docker Compose` · `Cisco Packet Tracer 9.0 (VLSM / ACLs / STP)` · `Linux (Ubuntu/Debian)` · `Git / GitHub` |
-| **Frontend & APIs** | `TypeScript` · `Next.js 16` · `React 19` · `Tailwind CSS` · `Thymeleaf` · `REST APIs (OpenAPI / Swagger)` |
+| **Infraestructura & Cloud** | `Google Cloud (VPC / MIG / Cloud SQL / IAM / IAP)` · `Docker` · `Docker Compose` · `Cisco Packet Tracer 9.0 (VLSM / ACLs / STP)` · `Linux` · `Git / GitHub` |
+| **Frontend & APIs** | `TypeScript` · `Next.js` · `React 18` · `Tailwind CSS` · `Thymeleaf` · `REST APIs (OpenAPI / Swagger)` |
 
 <br/>
 
@@ -69,7 +69,7 @@ Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Un
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ 1. Agent Shield MCP — AI Firewall & Sandboxing</h3>
+      <h3>🛡️ 1. Agent Shield MCP: AI Firewall & Sandboxing</h3>
       <p><b>Agentic AI Security | Python 3.11+ · FastMCP · Zero-Trust · SHA-256 Audit</b></p>
       <p>Capa de defensa perimetral para agentes autónomos. Intercepta llamadas de herramientas FastMCP en tiempo real para prevenir ejecuciones no autorizadas de código, inyecciones SQL y bucles de tokens descontrolados.</p>
       <ul>
@@ -101,7 +101,7 @@ Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Un
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 3. Lima Salud — Gestión Clínica Enterprise</h3>
+      <h3>🏥 3. Lima Salud: Gestión Clínica Enterprise</h3>
       <p><b>Backend Enterprise | Java 17 · Spring Boot 3 · Spring Security · JPA · MySQL 8</b></p>
       <p>Sistema transaccional completo para la administración hospitalaria: gestión de pacientes, médicos especialistas, historias clínicas y asignación concurrente de citas.</p>
       <ul>
@@ -117,16 +117,46 @@ Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Un
     </td>
     <td width="50%" valign="top">
       <h3>🏛️ 4. SIGIR - BCRP: Incidentes Regulatorios</h3>
-      <p><b>Arquitectura Hexagonal | Spring Boot 3.3 · PostgreSQL 15 · Docker Compose</b></p>
-      <p>Plataforma para la supervisión y reporte de incidentes regulatorios del Banco Central de Reserva del Perú (BCRP) en el ecosistema de pagos digitales interoperables.</p>
+      <p><b>Arquitectura Hexagonal | Spring Boot 3.3 · PostgreSQL 15 · Flyway · Docker Compose</b></p>
+      <p>Prototipo académico (equipo de 3, UTP) para la supervisión y reporte de incidentes regulatorios tomando como contexto las circulares públicas del BCRP en pagos digitales interoperables.</p>
       <ul>
-        <li><b>Arquitectura:</b> Hexagonal pura (Dominio agnóstico, Puertos inmutables y Adaptadores REST/JPA).</li>
-        <li><b>Datos:</b> PostgreSQL con triggers de auditoría forense para trazabilidad regulatoria.</li>
+        <li><b>Arquitectura:</b> Hexagonal (Dominio desacoplado, Puertos y Adaptadores REST/JPA).</li>
+        <li><b>Datos:</b> PostgreSQL 15 con migraciones Flyway y auditoría de trazabilidad.</li>
         <li><b>DevOps:</b> Pipeline reproducible multi-servicio orquestado vía Docker Compose.</li>
       </ul>
       <p>
         <a href="https://github.com/frankitoromas-tech/sigir-bcrp">
           <img src="https://img.shields.io/badge/Ver_Código-sigir--bcrp-C8102E?style=flat-square&logo=github&logoColor=white" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☁️ 5. AndesRetail GCP Cloud: Migración Enterprise</h3>
+      <p><b>Cloud Architecture | Google Cloud Platform · VPC · MIG · Cloud SQL · IAM · IAP</b></p>
+      <p>Diseño de arquitectura cloud de alta disponibilidad en GCP para migración retail con segmentación de red privada, balanceo HTTP(S), grupos de instancias administrados y acceso administrativo sin IP pública vía IAP.</p>
+      <ul>
+        <li><b>Red & Seguridad:</b> VPC dedicada, reglas de firewall de mínimo privilegio, IAM y túneles Identity-Aware Proxy.</li>
+        <li><b>Resiliencia:</b> Managed Instance Groups con autoescalado y Cloud SQL en subred privada.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/frankitoromas-tech/andesretail-gcp-cloud">
+          <img src="https://img.shields.io/badge/Ver_Código-andesretail--gcp--cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 6. CI/CD Pipelines: Incidencias & Ventas</h3>
+      <p><b>DevOps & Testing | Node.js (<code>node --test</code>) · Python · GitHub Actions CI/CD</b></p>
+      <p>Proyectos académicos UTP enfocados en validación automatizada de registros de incidencias TI y flujos de entrega continua con pipelines reproducibles en GitHub Actions.</p>
+      <p>
+        <a href="https://github.com/frankitoromas-tech/sistema-incidencias">
+          <img src="https://img.shields.io/badge/Ver_Código-sistema--incidencias-0F766E?style=flat-square&logo=github&logoColor=white" />
+        </a>
+        &nbsp;
+        <a href="https://github.com/frankitoromas-tech/sistema-ventas-cd">
+          <img src="https://img.shields.io/badge/Ver_Código-sistema--ventas--cd-0369A1?style=flat-square&logo=github&logoColor=white" />
         </a>
       </p>
     </td>
@@ -171,7 +201,7 @@ Estudiante de **7mo ciclo de Ingeniería de Sistemas e Informática** en la **Un
   <tr>
     <td width="50%" valign="top">
       <h3>🎨 7. Interactive Canvas Studio</h3>
-      <p><b>Frontend Engineering | React 19 · HTML5 Canvas API · GPU Compositing · Spring Physics</b></p>
+      <p><b>Frontend Engineering | React 18 · HTML5 Canvas API · GPU Compositing · Spring Physics</b></p>
       <p>Laboratorio interactivo de renderizado visual a 60 FPS con físicas de partículas estocásticas, evasión de puntero basada en máquinas de estado y aceleración por hardware con <code>translate3d</code>.</p>
       <p>
         <a href="https://github.com/frankitoromas-tech/interactive-canvas-studio">
@@ -203,13 +233,35 @@ Más allá del backend tradicional, diseño y construyo sistemas autónomos mode
 
 ---
 
-## 📜 Certificaciones & Formación Académica
+## 📜 Formación Académica & 12 Certificaciones Verificables
 
-- 🎓 **Ingeniería de Sistemas e Informática (7mo Ciclo)** — *Universidad Tecnológica del Perú (UTP)* (2022 - Actualidad)
-  - Turno noche (Disponibilidad laboral diurna 100% inmediata).
-- 🌐 **Certificación Oficial Cisco Networking Academy** — *Cisco NetAcad*
-  - Fundamentos de Ciberseguridad, Redes TCP/IP y Arquitectura de Comunicaciones.
-- 🏆 **Capacitación Continua:** Arquitecturas limpias en Spring Boot, Patrones GoF y Ecosistemas de IA Agéntica.
+### Formación Universitaria
+- 🎓 **Ingeniería de Sistemas e Informática (8vo Ciclo)** | *Universidad Tecnológica del Perú (UTP, SJL)*
+  - Turno noche: **disponibilidad laboral diurna 100% libre** (apto para prácticas preprofesionales bajo Ley N° 28518 / D.L. N° 1401).
+
+### Certificaciones Oficiales Verificables
+
+#### Anthropic / Claude Academy (10 insignias)
+
+| # | Certificación | Fecha | Verificación Oficial |
+| :--- | :--- | :--- | :--- |
+| 1 | **Introduction to Evals** | Dic 2026 | [Verificar (`a723a63d...`)](https://academy.claude.com/verify/a723a63d6c9a74f68c7b958e4b4a0002) |
+| 2 | **Introduction to Model Context Protocol** | Dic 2026 | [Verificar (`be4516df...`)](https://academy.claude.com/verify/be4516dfa17a53d12e912796f3b68042) |
+| 3 | **Claude Platform 101** | Dic 2026 | [Verificar (`3a56cfa7...`)](https://academy.claude.com/verify/3a56cfa75bb1416e7af93e8801b988a9) |
+| 4 | **Introduction to Claude Cowork** | Dic 2026 | [Verificar (`f94ad8a6...`)](https://academy.claude.com/verify/f94ad8a6dfbae04fa1138a570746a4c1) |
+| 5 | **AI Fluency: Framework and Foundations** | Dic 2026 | [Verificar (`c66f82a2...`)](https://academy.claude.com/verify/c66f82a2fc5370696d4ce69b7b75a521) |
+| 6 | **AI Capabilities and Limitations** | Dic 2026 | [Verificar (`9cc22356...`)](https://academy.claude.com/verify/9cc22356fbff22c55cfbc035a2abb8ec) |
+| 7 | **Claude 101** | Dic 2026 | [Verificar (`17188938...`)](https://academy.claude.com/verify/17188938f9125d80af2346644788eb68) |
+| 8 | **Claude Code in Action** | Nov 2026 | [Verificar (`1bfb5bb5...`)](https://academy.claude.com/verify/1bfb5bb55beb6d1b4970ce49b74ed90b) |
+| 9 | **Claude Code 101** | Nov 2026 | [Verificar (`ac1663c5...`)](https://academy.claude.com/verify/ac1663c579cf343fa8ce9d494c663dfc) |
+| 10 | **AI Fluency for Educators** | Nov 2026 | [Verificar (`fde0cb16...`)](https://academy.claude.com/verify/fde0cb16571a0885ad232c7ab1fcc7d8) |
+
+#### Cisco Networking Academy / UTP (2 certificaciones)
+
+| # | Certificación | Fecha | Credencial / Verificación |
+| :--- | :--- | :--- | :--- |
+| 11 | **Administración de Amenazas Cibernéticas (Cyber Threat Management)** | Nov 2026 | [Verificar en NetAcad (`51fe2a63...`)](https://www.netacad.com/recognitions/verify/51fe2a63-0465-40e3-a13e-e7df396defd6) |
+| 12 | **Introducción a la Ciberseguridad** | Ago 2026 | ID: `6a7a7015-25d2-4ce9-97b6-aa98acb4ee10` |
 
 ---
 
@@ -252,6 +304,6 @@ Más allá del backend tradicional, diseño y construyo sistemas autónomos mode
 
 <br/><br/>
 
-<sub>Firma de Ingeniería: Φρανκοσύνη/Francus. 🐦‍🔥 (Frank Emiliano Vargas Huamán) — Lima, Perú © 2026</sub>
+<sub>Firma de Ingeniería: Φρανκοσύνη/Francus. 🐦‍🔥 (Frank Emiliano Vargas Huamán) · Lima, Perú © 2026</sub>
 
 </div>
